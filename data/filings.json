@@ -1,7 +1,107 @@
 {
- "generated_at": "2026-12-02T02:39:46.418496+00:00",
+ "generated_at": "2026-12-03T07:29:00.287870+00:00",
  "source": "efdsearch.senate.gov",
  "filings": [
+  {
+   "id": "2c6aa6e3-1d8d-4ac5-a68a-f9b181eec9f1",
+   "first": "David H",
+   "last": "Mccormick",
+   "filed": "2026-12-02",
+   "url": "https://efdsearch.senate.gov/search/view/ptr/2c6aa6e3-1d8d-4ac5-a68a-f9b181eec9f1/",
+   "paper": false,
+   "transactions": [
+    {
+     "date": "2026-11-16",
+     "owner": "Spouse",
+     "ticker": "",
+     "asset": "PENNSYLVANIA ST GO Rate/Coupon: 5% Matures: 2031-09-01",
+     "asset_type": "Municipal Security",
+     "type": "Purchase",
+     "amount": "$100,001 - $250,000",
+     "comment": "--"
+    },
+    {
+     "date": "2026-11-10",
+     "owner": "Spouse",
+     "ticker": "",
+     "asset": "GS Managed Structured Note Strategy S&P 500 Linked Note",
+     "asset_type": "Stock",
+     "type": "Purchase",
+     "amount": "$250,001 - $500,000",
+     "comment": "--"
+    },
+    {
+     "date": "2026-11-09",
+     "owner": "Spouse",
+     "ticker": "",
+     "asset": "GS Managed Structured Note Strategy S&P 500 Linked Note",
+     "asset_type": "Stock",
+     "type": "Purchase",
+     "amount": "$100,001 - $250,000",
+     "comment": "--"
+    },
+    {
+     "date": "2026-11-05",
+     "owner": "Spouse",
+     "ticker": "",
+     "asset": "GS Managed Structured Note Strategy S&P 500 Linked Note",
+     "asset_type": "Stock",
+     "type": "Purchase",
+     "amount": "$100,001 - $250,000",
+     "comment": "--"
+    },
+    {
+     "date": "2026-11-04",
+     "owner": "Spouse",
+     "ticker": "",
+     "asset": "GS Managed Structured Note Strategy S&P 500 Linked Note",
+     "asset_type": "Stock",
+     "type": "Purchase",
+     "amount": "$250,001 - $500,000",
+     "comment": "--"
+    },
+    {
+     "date": "2026-11-02",
+     "owner": "Spouse",
+     "ticker": "",
+     "asset": "SPRINGFIELD TWP SCH DIST PA GO Rate/Coupon: 5% Matures: 2030-11-15",
+     "asset_type": "Municipal Security",
+     "type": "Sale (Full)",
+     "amount": "$500,001 - $1,000,000",
+     "comment": "--"
+    },
+    {
+     "date": "2026-11-02",
+     "owner": "Spouse",
+     "ticker": "",
+     "asset": "NORTHAMPTON CNTY PA GEN PURP A REV Rate/Coupon: 5% Matures: 2034-11-15",
+     "asset_type": "Municipal Security",
+     "type": "Sale (Full)",
+     "amount": "$250,001 - $500,000",
+     "comment": "--"
+    },
+    {
+     "date": "2026-11-02",
+     "owner": "Spouse",
+     "ticker": "",
+     "asset": "CORPUS CHRISTI TEX UTIL SYS REV Rate/Coupon: 5% Matures: 2029-07-15",
+     "asset_type": "Municipal Security",
+     "type": "Sale (Full)",
+     "amount": "$250,001 - $500,000",
+     "comment": "--"
+    },
+    {
+     "date": "2026-11-02",
+     "owner": "Spouse",
+     "ticker": "",
+     "asset": "ALVIN TEX INDPT SCH DIST GO Rate/Coupon: 5% Matures: 2035-02-15",
+     "asset_type": "Municipal Security",
+     "type": "Sale (Full)",
+     "amount": "$250,001 - $500,000",
+     "comment": "--"
+    }
+   ]
+  },
   {
    "id": "1d75cb4e-2c07-44bc-b985-ef13e1142388",
    "first": "John W",
