@@ -1,7 +1,37 @@
 {
- "generated_at": "2026-12-04T14:54:25.534409+00:00",
+ "generated_at": "2026-12-05T15:40:25.035292+00:00",
  "source": "efdsearch.senate.gov",
  "filings": [
+  {
+   "id": "79f071aa-f042-4d52-b525-8ebc5808d09c",
+   "first": "Timothy P",
+   "last": "Sheehy",
+   "filed": "2026-12-04",
+   "url": "https://efdsearch.senate.gov/search/view/ptr/79f071aa-f042-4d52-b525-8ebc5808d09c/",
+   "paper": false,
+   "transactions": [
+    {
+     "date": "2026-06-30",
+     "owner": "Self",
+     "ticker": "",
+     "asset": "ElementCompany LLC \u2013 WCAS XIV Co-Investors LLC \u2013 Select Medical Company: Select Medical\n                                                    \n                                                        \u00a0(Mechanicsburg, PA) Description: Healthcare Facilities",
+     "asset_type": "Non-Public Stock",
+     "type": "Purchase",
+     "amount": "$1,001 - $15,000",
+     "comment": "Asset of, and investment made at the direction of, WCAS XIV Co-Investors LLC subsidiary.  It is unclear whether filer\u2019s indirect interest through multiple layers of ownership requires reporting the transaction.  Filer is reporting in the interest of public disclosure."
+    },
+    {
+     "date": "2026-10-20",
+     "owner": "Self",
+     "ticker": "",
+     "asset": "ElementCompany LLC \u2013 WCAS XIV Co-Investors LLC \u2013 Primary Care Parent II, LLC Company: Primary Care Parent II, LLC\n                                                    \n                                                        \u00a0(Louisville, KY) Description: Joint Venture Healthcare Provider",
+     "asset_type": "Non-Public Stock",
+     "type": "Sale (Full)",
+     "amount": "$1,001 - $15,000",
+     "comment": "Asset of, and investment made at the direction of, WCAS XIV Co-Investors LLC subsidiary.  It is unclear whether filer\u2019s indirect interest through multiple layers of ownership requires reporting the transaction.  Filer is reporting in the interest of public disclosure."
+    }
+   ]
+  },
   {
    "id": "2c6aa6e3-1d8d-4ac5-a68a-f9b181eec9f1",
    "first": "David H",
