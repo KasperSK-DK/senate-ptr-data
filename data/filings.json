@@ -1,7 +1,47 @@
 {
- "generated_at": "2026-12-15T01:52:06.042404+00:00",
+ "generated_at": "2026-12-16T02:22:28.692782+00:00",
  "source": "efdsearch.senate.gov",
  "filings": [
+  {
+   "id": "8025fb1f-7af2-4781-8bfc-4e6baa319996",
+   "first": "A. Mitchell",
+   "last": "Mcconnell, Jr.",
+   "filed": "2026-12-15",
+   "url": "https://efdsearch.senate.gov/search/view/ptr/8025fb1f-7af2-4781-8bfc-4e6baa319996/",
+   "paper": false,
+   "transactions": [
+    {
+     "date": "2026-12-01",
+     "owner": "Spouse",
+     "ticker": "WFC",
+     "asset": "Wells Fargo & Company Common Stock",
+     "asset_type": "Stock",
+     "type": "Purchase",
+     "amount": "$15,001 - $50,000",
+     "comment": "Dividend Reinvestment"
+    }
+   ]
+  },
+  {
+   "id": "2dd4668b-3e6c-4dd1-b6bf-0e75e89cfe4b",
+   "first": "Alan",
+   "last": "Armstrong",
+   "filed": "2026-12-15",
+   "url": "https://efdsearch.senate.gov/search/view/ptr/2dd4668b-3e6c-4dd1-b6bf-0e75e89cfe4b/",
+   "paper": false,
+   "transactions": [
+    {
+     "date": "2026-11-25",
+     "owner": "Joint",
+     "ticker": "",
+     "asset": "Florida State Transportation Revenue Bond Rate/Coupon: 5.0% Matures: 2035-07-01",
+     "asset_type": "Municipal Security",
+     "type": "Purchase",
+     "amount": "$15,001 - $50,000",
+     "comment": "--"
+    }
+   ]
+  },
   {
    "id": "5bd12135-e879-4644-b658-8b2732c1ea80",
    "first": "Rick",
