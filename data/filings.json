@@ -1,7 +1,427 @@
 {
- "generated_at": "2026-12-30T14:23:47.172226+00:00",
+ "generated_at": "2026-12-31T14:36:21.642888+00:00",
  "source": "efdsearch.senate.gov",
  "filings": [
+  {
+   "id": "3018731b-fdd3-4f8a-9646-62d4a653b979",
+   "first": "Richard",
+   "last": "Blumenthal",
+   "filed": "2026-12-30",
+   "url": "https://efdsearch.senate.gov/search/view/ptr/3018731b-fdd3-4f8a-9646-62d4a653b979/",
+   "paper": false,
+   "transactions": [
+    {
+     "date": "2026-12-04",
+     "owner": "Spouse",
+     "ticker": "",
+     "asset": "MH Built to Last LLC Company: MH Built to Last LLC\n                                                    \n                                                        \u00a0(New York, NY) Description: Partnership",
+     "asset_type": "Other",
+     "type": "Sale (Partial)",
+     "amount": "$15,001 - $50,000",
+     "comment": "Underlying Asset of Peter L. Malkin Family 2000 LLC"
+    },
+    {
+     "date": "2026-12-04",
+     "owner": "Spouse",
+     "ticker": "",
+     "asset": "Radcliff Spoons II (Feeder) LLC Company: Radcliff Spoons II (Feeder) LLC\n                                                    \n                                                        \u00a0(New York, NY) Description: Private Equity",
+     "asset_type": "Other",
+     "type": "Purchase",
+     "amount": "$100,001 - $250,000",
+     "comment": "Underlying asset of Peter L. Malkin Family 2000 LLC"
+    },
+    {
+     "date": "2026-12-07",
+     "owner": "Spouse",
+     "ticker": "",
+     "asset": "MH Built to Last LLC Company: MH Built to Last LLC\n                                                    \n                                                        \u00a0(New York, NY) Description: Partnership",
+     "asset_type": "Other",
+     "type": "Purchase",
+     "amount": "$1,001 - $15,000",
+     "comment": "Underlying asset of Hedge Holdings LLC"
+    },
+    {
+     "date": "2026-12-07",
+     "owner": "Spouse",
+     "ticker": "",
+     "asset": "MH Built to Last LLC Company: MH Built to Last LLC\n                                                    \n                                                        \u00a0(New York, NY) Description: Partnership",
+     "asset_type": "Other",
+     "type": "Purchase",
+     "amount": "$1,001 - $15,000",
+     "comment": "Underlying asset of Summa I LLC"
+    },
+    {
+     "date": "2026-12-07",
+     "owner": "Spouse",
+     "ticker": "",
+     "asset": "MH Built to Last LLC Company: MH Built to Last LLC\n                                                    \n                                                        \u00a0(New York, NY) Description: Partnership",
+     "asset_type": "Other",
+     "type": "Purchase",
+     "amount": "$1,001 - $15,000",
+     "comment": "Underlying asset of LarryMae Partners LLC"
+    },
+    {
+     "date": "2026-12-07",
+     "owner": "Spouse",
+     "ticker": "",
+     "asset": "MH Built to Last LLC Company: MH Built to Last LLC\n                                                    \n                                                        \u00a0(New York, NY) Description: Partnership",
+     "asset_type": "Other",
+     "type": "Purchase",
+     "amount": "$1,001 - $15,000",
+     "comment": "Underlying asset of 3M's Partners LLC"
+    },
+    {
+     "date": "2026-12-07",
+     "owner": "Spouse",
+     "ticker": "",
+     "asset": "MH Built to Last LLC Company: MH Built to Last LLC\n                                                    \n                                                        \u00a0(New York, NY) Description: Partnership",
+     "asset_type": "Other",
+     "type": "Purchase",
+     "amount": "$1,001 - $15,000",
+     "comment": "Underlying asset of 3M's Partners LLC, owned through Peter L. Malkin Family 9 LLC"
+    },
+    {
+     "date": "2026-12-07",
+     "owner": "Spouse",
+     "ticker": "",
+     "asset": "MH Built to Last LLC Company: MH Built to Last LLC\n                                                    \n                                                        \u00a0(New York, NY) Description: Partnership",
+     "asset_type": "Other",
+     "type": "Purchase",
+     "amount": "$1,001 - $15,000",
+     "comment": "Underlying Asset of Other One LLC"
+    },
+    {
+     "date": "2026-12-07",
+     "owner": "Spouse",
+     "ticker": "",
+     "asset": "MH Built to Last LLC Company: MH Built to Last LLC\n                                                    \n                                                        \u00a0(New York, NY) Description: Partnership",
+     "asset_type": "Other",
+     "type": "Purchase",
+     "amount": "$15,001 - $50,000",
+     "comment": "Underlying Asset of Peter L. Malkin Family 9 LLC"
+    },
+    {
+     "date": "2026-12-07",
+     "owner": "Spouse",
+     "ticker": "",
+     "asset": "MH Built to Last LLC Company: MH Built to Last LLC\n                                                    \n                                                        \u00a0(New York, NY) Description: Partnership",
+     "asset_type": "Other",
+     "type": "Purchase",
+     "amount": "$15,001 - $50,000",
+     "comment": "Underlying Asset of Peter L. Malkin Family 2000 LLC"
+    },
+    {
+     "date": "2026-12-04",
+     "owner": "Spouse",
+     "ticker": "",
+     "asset": "MH Built to Last LLC Company: MH Built to Last LLC\n                                                    \n                                                        \u00a0(New York, NY) Description: Partnership",
+     "asset_type": "Other",
+     "type": "Purchase",
+     "amount": "$1,001 - $15,000",
+     "comment": "Underlying asset of Hedge Holdings LLC"
+    },
+    {
+     "date": "2026-12-04",
+     "owner": "Spouse",
+     "ticker": "",
+     "asset": "MH Four Winds LLC Company: MH Four Winds LLC\n                                                    \n                                                        \u00a0(New York, NY) Description: Partnership",
+     "asset_type": "Other",
+     "type": "Sale (Partial)",
+     "amount": "$15,001 - $50,000",
+     "comment": "Underlying asset of Hedge Holdings LLC"
+    },
+    {
+     "date": "2026-12-04",
+     "owner": "Spouse",
+     "ticker": "",
+     "asset": "MH Built to Last LLC Company: MH Built to Last LLC\n                                                    \n                                                        \u00a0(New York, NY) Description: Partnership",
+     "asset_type": "Other",
+     "type": "Sale (Partial)",
+     "amount": "$1,001 - $15,000",
+     "comment": "Underlying asset of Hedge Holdings LLC"
+    },
+    {
+     "date": "2026-12-04",
+     "owner": "Spouse",
+     "ticker": "",
+     "asset": "MH Built to Last LLC Company: MH Built to Last LLC\n                                                    \n                                                        \u00a0(New York, NY) Description: Partnership",
+     "asset_type": "Other",
+     "type": "Sale (Partial)",
+     "amount": "$1,001 - $15,000",
+     "comment": "Underlying asset of Summa I LLC"
+    },
+    {
+     "date": "2026-12-04",
+     "owner": "Spouse",
+     "ticker": "",
+     "asset": "MH Four Winds LLC Company: MH Four Winds LLC\n                                                    \n                                                        \u00a0(New York, NY) Description: Partnership",
+     "asset_type": "Other",
+     "type": "Sale (Partial)",
+     "amount": "$15,001 - $50,000",
+     "comment": "Underlying asset of Summa I LLC"
+    },
+    {
+     "date": "2026-12-04",
+     "owner": "Spouse",
+     "ticker": "",
+     "asset": "MH Four Winds LLC Company: MH Four Winds LLC\n                                                    \n                                                        \u00a0(New York, NY) Description: Partnership",
+     "asset_type": "Other",
+     "type": "Sale (Partial)",
+     "amount": "$50,001 - $100,000",
+     "comment": "Underlying asset of LarryMae Partners LLC"
+    },
+    {
+     "date": "2026-12-04",
+     "owner": "Spouse",
+     "ticker": "",
+     "asset": "MH Built to Last LLC Company: MH Built to Last LLC\n                                                    \n                                                        \u00a0(New York, NY) Description: Partnership",
+     "asset_type": "Other",
+     "type": "Purchase",
+     "amount": "$1,001 - $15,000",
+     "comment": "Underlying asset of LarryMae Partners LLC"
+    },
+    {
+     "date": "2026-12-04",
+     "owner": "Spouse",
+     "ticker": "",
+     "asset": "MH Built to Last LLC Company: MH Built to Last LLC\n                                                    \n                                                        \u00a0(New York, NY) Description: Partnership",
+     "asset_type": "Other",
+     "type": "Sale (Partial)",
+     "amount": "$1,001 - $15,000",
+     "comment": "Underlying asset of LarryMae Partners LLC"
+    },
+    {
+     "date": "2026-12-04",
+     "owner": "Spouse",
+     "ticker": "",
+     "asset": "MH Built to Last LLC Company: MH Built to Last LLC\n                                                    \n                                                        \u00a0(New York, NY) Description: Partnership",
+     "asset_type": "Other",
+     "type": "Sale (Partial)",
+     "amount": "$1,001 - $15,000",
+     "comment": "Underlying asset of 3M's Partners LLC, owned through Peter L. Malkin Family 9 LLC"
+    },
+    {
+     "date": "2026-12-04",
+     "owner": "Spouse",
+     "ticker": "",
+     "asset": "MH Four Winds LLC Company: MH Four Winds LLC\n                                                    \n                                                        \u00a0(New York, NY) Description: Partnership",
+     "asset_type": "Other",
+     "type": "Sale (Partial)",
+     "amount": "$1,001 - $15,000",
+     "comment": "Underlying asset of 3M's Partners LLC"
+    },
+    {
+     "date": "2026-12-04",
+     "owner": "Spouse",
+     "ticker": "",
+     "asset": "MH Four Winds LLC Company: MH Four Winds LLC\n                                                    \n                                                        \u00a0(New York, NY) Description: Partnership",
+     "asset_type": "Other",
+     "type": "Sale (Partial)",
+     "amount": "$15,001 - $50,000",
+     "comment": "Underlying asset of 3M's Partners LLC, owned through Peter L. Malkin Family 9 LLC"
+    },
+    {
+     "date": "2026-12-04",
+     "owner": "Spouse",
+     "ticker": "",
+     "asset": "MH Built to Last LLC Company: MH Built to Last LLC\n                                                    \n                                                        \u00a0(New York, NY) Description: Partnership",
+     "asset_type": "Other",
+     "type": "Sale (Partial)",
+     "amount": "$1,001 - $15,000",
+     "comment": "Underlying Asset of Other One LLC"
+    },
+    {
+     "date": "2026-12-04",
+     "owner": "Spouse",
+     "ticker": "",
+     "asset": "MH Four Winds LLC Company: MH Four Winds LLC\n                                                    \n                                                        \u00a0(New York, NY) Description: Partnership",
+     "asset_type": "Other",
+     "type": "Sale (Partial)",
+     "amount": "$15,001 - $50,000",
+     "comment": "Underlying Asset of Other One LLC"
+    },
+    {
+     "date": "2026-12-04",
+     "owner": "Spouse",
+     "ticker": "",
+     "asset": "MH Built to Last LLC Company: MH Built to Last LLC\n                                                    \n                                                        \u00a0(New York, NY) Description: Partnership",
+     "asset_type": "Other",
+     "type": "Sale (Partial)",
+     "amount": "$1,001 - $15,000",
+     "comment": "Underlying Asset of Peter L. Malkin Family 9 LLC"
+    },
+    {
+     "date": "2026-12-04",
+     "owner": "Spouse",
+     "ticker": "",
+     "asset": "MH Four Winds LLC Company: MH Four Winds LLC\n                                                    \n                                                        \u00a0(New York, NY) Description: Partnership",
+     "asset_type": "Other",
+     "type": "Sale (Partial)",
+     "amount": "$250,001 - $500,000",
+     "comment": "Underlying Asset of Peter L. Malkin Family 9 LLC"
+    },
+    {
+     "date": "2026-12-04",
+     "owner": "Spouse",
+     "ticker": "",
+     "asset": "MH Built to Last LLC Company: MH Built to Last LLC\n                                                    \n                                                        \u00a0(New York, NY) Description: Partnership",
+     "asset_type": "Other",
+     "type": "Purchase",
+     "amount": "$15,001 - $50,000",
+     "comment": "Underlying Asset of Peter L. Malkin Family 9 LLC"
+    },
+    {
+     "date": "2026-12-04",
+     "owner": "Spouse",
+     "ticker": "",
+     "asset": "MH Four Winds LLC Company: MH Four Winds LLC\n                                                    \n                                                        \u00a0(New York, NY) Description: Partnership",
+     "asset_type": "Other",
+     "type": "Sale (Partial)",
+     "amount": "$250,001 - $500,000",
+     "comment": "Underlying Asset of Peter L. Malkin Family 2000 LLC"
+    },
+    {
+     "date": "2026-12-04",
+     "owner": "Spouse",
+     "ticker": "",
+     "asset": "MH Built to Last LLC Company: MH Built to Last LLC\n                                                    \n                                                        \u00a0(New York, NY) Description: Partnership",
+     "asset_type": "Other",
+     "type": "Purchase",
+     "amount": "$15,001 - $50,000",
+     "comment": "Underlying Asset of Peter L. Malkin Family 2000 LLC"
+    },
+    {
+     "date": "2026-11-19",
+     "owner": "Spouse",
+     "ticker": "",
+     "asset": "MH Built to Last LLC Company: MH Built to Last LLC\n                                                    \n                                                        \u00a0(New York, NY) Description: Partnership",
+     "asset_type": "Other",
+     "type": "Purchase",
+     "amount": "$1,001 - $15,000",
+     "comment": "Underlying Asset of Hedge Holdings LLC"
+    },
+    {
+     "date": "2026-11-19",
+     "owner": "Spouse",
+     "ticker": "",
+     "asset": "MH Built to Last LLC Company: MH Built to Last LLC\n                                                    \n                                                        \u00a0(New York, NY) Description: Partnership",
+     "asset_type": "Other",
+     "type": "Purchase",
+     "amount": "$1,001 - $15,000",
+     "comment": "Underlying Asset of LarryMae Partners LLC"
+    },
+    {
+     "date": "2026-11-19",
+     "owner": "Spouse",
+     "ticker": "",
+     "asset": "MH Built to Last LLC Company: MH Built to Last LLC\n                                                    \n                                                        \u00a0(New York, NY) Description: Partnership",
+     "asset_type": "Other",
+     "type": "Purchase",
+     "amount": "$1,001 - $15,000",
+     "comment": "Underlying Asset of Peter L. Malkin Family 9 LLC"
+    },
+    {
+     "date": "2026-11-19",
+     "owner": "Spouse",
+     "ticker": "",
+     "asset": "MH Built to Last LLC Company: MH Built to Last LLC\n                                                    \n                                                        \u00a0(New York, NY) Description: Partnership",
+     "asset_type": "Other",
+     "type": "Purchase",
+     "amount": "$1,001 - $15,000",
+     "comment": "Underlying Asset of Peter L. Malkin Family 2000 LLC"
+    },
+    {
+     "date": "2026-11-17",
+     "owner": "Spouse",
+     "ticker": "",
+     "asset": "MH Four Winds LLC Company: MH Four Winds LLC\n                                                    \n                                                        \u00a0(New York, NY) Description: Partnership",
+     "asset_type": "Other",
+     "type": "Sale (Partial)",
+     "amount": "$15,001 - $50,000",
+     "comment": "Underlying Asset of Hedge Holdings LLC"
+    },
+    {
+     "date": "2026-11-17",
+     "owner": "Spouse",
+     "ticker": "",
+     "asset": "MH Four Winds LLC Company: MH Four Winds LLC\n                                                    \n                                                        \u00a0(New York, NY) Description: Partnership",
+     "asset_type": "Other",
+     "type": "Sale (Partial)",
+     "amount": "$15,001 - $50,000",
+     "comment": "Underlying Asset of Summa I LLC"
+    },
+    {
+     "date": "2026-11-17",
+     "owner": "Spouse",
+     "ticker": "",
+     "asset": "MH Four Winds LLC Company: MH Four Winds LLC\n                                                    \n                                                        \u00a0(New York, NY) Description: Partnership",
+     "asset_type": "Other",
+     "type": "Sale (Partial)",
+     "amount": "$50,001 - $100,000",
+     "comment": "Underlying Asset of LarryMae Partners LLC"
+    },
+    {
+     "date": "2026-11-17",
+     "owner": "Spouse",
+     "ticker": "",
+     "asset": "MH Four Winds LLC Company: MH Four Winds LLC\n                                                    \n                                                        \u00a0(New York, NY) Description: Partnership",
+     "asset_type": "Other",
+     "type": "Sale (Partial)",
+     "amount": "$1,001 - $15,000",
+     "comment": "Underlying asset of 3M's Partners LLC"
+    },
+    {
+     "date": "2026-11-17",
+     "owner": "Spouse",
+     "ticker": "",
+     "asset": "MH Four Winds LLC Company: MH Four Winds LLC\n                                                    \n                                                        \u00a0(New York, NY) Description: Partnership",
+     "asset_type": "Other",
+     "type": "Sale (Partial)",
+     "amount": "$15,001 - $50,000",
+     "comment": "Underlying asset of 3M's Partners LLC, owned through Peter L. Malkin Family 9 LLC"
+    },
+    {
+     "date": "2026-11-17",
+     "owner": "Spouse",
+     "ticker": "",
+     "asset": "MH Four Winds LLC Company: MH Four Winds LLC\n                                                    \n                                                        \u00a0(New York, NY) Description: Partnership",
+     "asset_type": "Other",
+     "type": "Sale (Partial)",
+     "amount": "$15,001 - $50,000",
+     "comment": "Underlying Asset of Other One LLC"
+    },
+    {
+     "date": "2026-11-17",
+     "owner": "Spouse",
+     "ticker": "",
+     "asset": "MH Four Winds LLC Company: MH Four Winds LLC\n                                                    \n                                                        \u00a0(New York, NY) Description: Partnership",
+     "asset_type": "Other",
+     "type": "Sale (Partial)",
+     "amount": "$250,001 - $500,000",
+     "comment": "Underlying Asset of Peter L. Malkin Family 9 LLC"
+    },
+    {
+     "date": "2026-11-17",
+     "owner": "Spouse",
+     "ticker": "",
+     "asset": "MH Four Winds LLC Company: MH Four Winds LLC\n                                                    \n                                                        \u00a0(New York, NY) Description: Partnership",
+     "asset_type": "Other",
+     "type": "Sale (Partial)",
+     "amount": "$250,001 - $500,000",
+     "comment": "Underlying Asset of Peter L. Malkin Family 2000 LLC"
+    },
+    {
+     "date": "2026-11-17",
+     "owner": "Spouse",
+     "ticker": "",
+     "asset": "Inter Co DR2 - Stock - Sao Paulo, Brazil",
+     "asset_type": "Stock",
+     "type": "Sale (Full)",
+     "amount": "$1,001 - $15,000",
+     "comment": "Underlying Asset of Peter L. Malkin Family 9 LLC."
+    }
+   ]
+  },
   {
    "id": "faa857d3-c22a-44c7-ad42-79020a0f256c",
    "first": "John",
